@@ -1,4 +1,0 @@
-PyMuPDF
-Pillow
-pypdf
-pdf2image
